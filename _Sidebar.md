@@ -1,3 +1,3 @@
 [[Home]]
-
 * [[Summary]]
+  * [[Summary: Class]]
