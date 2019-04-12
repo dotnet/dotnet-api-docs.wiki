@@ -1,3 +1,3 @@
 [[Home]]
 * [[Summary]]
-  * [[Summary: Class]]
+  * [Class](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Class)
