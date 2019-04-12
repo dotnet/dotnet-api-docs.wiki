@@ -1,3 +1,3 @@
-[[API writing guidelines]]
+[[Home]]
 
 * [[Summary]]
