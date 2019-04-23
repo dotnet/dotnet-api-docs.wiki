@@ -1,6 +1,6 @@
 ## Class
 
-The following table provides wording guidelines, boilerplate text, and examples of Summary sections in class pages. For event-related classes, such as **EventArgs** and event-handler delegates, see the [Event-related](#event-related) section.
+The following table provides wording guidelines, boilerplate text, and examples of Summary sections in class pages. For event-related classes, such as **EventArgs** and event-handler delegates, see the [Event-related](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Event-related) section.
 
 | Item | Wording | Examples |
 |------|---------|----------|
