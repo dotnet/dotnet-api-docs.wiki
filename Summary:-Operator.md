@@ -1,4 +1,4 @@
-The following table provides wording guidelines and boilerplate text for Summary sections in operator pages. For guidelines about documenting overloaded operators, see [Overloaded member](#overloaded-member).
+The following table provides wording guidelines and boilerplate text for Summary sections in operator pages. For guidelines about documenting overloaded operators, see [Overloaded member](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Overloaded-member).
 
 | Item | Wording | Examples |
 |------|---------|----------|
