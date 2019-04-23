@@ -1,0 +1,12 @@
+The following table provides wording guidelines and boilerplate text for Summary sections in method pages. For guidelines about **On**_\<Event>_ methods, see the [Event-related](#event-related) section. For guidelines about documenting overloaded methods, see [Overloaded member](#overloaded-member).
+
+| Item | Wording | Examples |
+|------|---------|----------|
+| General method  | \<Begin with a present-tense third-person verb.> | ***DataGrid*** *class summary:*<br />Displays XDO data in a scrollable grid.<br /><br />***Application.DoEvents*** *method summary:*<br />Processes Windows messages that are currently in the message queue. |
+| **Dispose** method, general overload | Releases the resources used by the current instance of the **\<class>** class. | ***ComponentDesigner.Dispose*** *method summary:*<br />Releases the resources used by the current instance of the **ComponentDesigner** class. |
+| **Dispose()** method | Releases the resources used by the current instance of the **\<class>** class. | ***Timer.Dispose*** *method summary:*<br />Releases the resources used by the current instance of the **Timer** class. |
+| **Dispose(Boolean)** method | Called by the **Dispose()** and **Finalize()** methods to release the managed and unmanaged resources used by the current instance of the **\<class>** class.  | ***DocumentDesigner.Dispose*** *method (Boolean):*<br />Called by the **Dispose()** and **Finalize()** methods to release the managed and unmanaged resources used by the current instance of the **DocumentDesigner** class. |
+| **ShouldSerialize** *\<Property>* method | Indicates whether the *\<Property>* property should be persisted. | ***DataGrid.ShouldSerializeBackgroundColor*** *method summary:*<br />Indicates whether the **BackgroundColor** property should be persisted. |
+| **Reset**_\<Property>_ method | Resets the *\<Property>* property to its default value. | ***Control.ResetText*** *method summary:*<br />Resets the **Text** property to its default value. |
+| Method that always throws an exception | Throws a/an *\<ExceptionType>* exception in all cases.<br /><br />**Note:**<br />In the Remarks section, explain why the member is not supported. | ***DataGridViewSelectedRowCollection.Clear*** *method summary:*<br />Throws a **NotSupportedException** exception in all cases. |
+| Explicit interface method implementation | \<Copy from the interface member if appropriate> |
