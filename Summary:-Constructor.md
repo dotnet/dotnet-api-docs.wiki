@@ -1,4 +1,4 @@
-The following table provides wording guidelines and boilerplate text for Summary sections in constructor pages. For guidelines on documenting overloaded constructors, see the [Overloaded member](#overloaded-member) section.
+The following table provides wording guidelines and boilerplate text for Summary sections in constructor pages. For guidelines on documenting overloaded constructors, see the [Overloaded member](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Overloaded-member) section.
 
 | Item | Wording | Examples |
 |------|---------|----------|
