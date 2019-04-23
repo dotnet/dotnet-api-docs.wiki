@@ -1,4 +1,4 @@
-The following table provides wording guidelines and boilerplate text for Summary sections in method pages. For guidelines about **On**_\<Event>_ methods, see the [Event-related](#event-related) section. For guidelines about documenting overloaded methods, see [Overloaded member](#overloaded-member).
+The following table provides wording guidelines and boilerplate text for Summary sections in method pages. For guidelines about **On**_\<Event>_ methods, see the [Event-related](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Event-related) section. For guidelines about documenting overloaded methods, see [Overloaded member](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Overloaded-member).
 
 | Item | Wording | Examples |
 |------|---------|----------|
