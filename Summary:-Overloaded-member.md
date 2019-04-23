@@ -10,7 +10,7 @@ When a class explicitly defines multiple overloads, docs.microsoft.com can displ
 
 Provide a separate summary for each individual overload topic in docs.microsoft.com. Use wording that reflects that overload's parameters and distinguishes that overload from the general summary and from the summaries of other overloads. The summary should provide enough information to help users select the overload that they'd like to call.
 
-For example, here's the general summary and individual overload summaries for the overloaded [System.IO.BinaryReader.Read](https://docs.microsoft.com/dotnet/api/system.io.binaryreader.read?view=netframework-4.8) method.
+For example, here's the general summary and individual overload summaries for the overloaded [System.IO.BinaryReader.Read](https://docs.microsoft.com/dotnet/api/system.io.binaryreader.read) method.
 
 |   |   |   |
 |---|---|---|
