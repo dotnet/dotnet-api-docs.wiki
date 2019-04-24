@@ -4,4 +4,4 @@ For general guidelines for writing parameter descriptions, see [Parameters](http
 
 | Parameter type | Wording | Example |
 |----------------|---------|---------|
-| **EventArgs** | The data for the event. | *e*<br />Type: **System.Windows.Forms.TreeViewEventArgs**<<br />The data for the event. |
+| **EventArgs** | The data for the event. | *e*<br />Type: **System.Windows.Forms.TreeViewEventArgs**<br />The data for the event. |
