@@ -13,14 +13,14 @@ docs.microsoft.com displays a Parameters section automatically if it's required.
 
 ## How-To
 
-docs.microsoft.com automatically populates the Parameter column of the Parameters table with the name of each parameter, and applies the correct style. However, be sure to apply the **parameterReference** tag to other occurrences of parameter names throughout the documentation, including the Description column in the table.
+docs.microsoft.com automatically populates the Parameter column of the Parameters table with the name of each parameter, and applies the correct style. However, be sure to apply the **parameterReference** tag to other occurrences of parameter names throughout the documentation.
 
 The guidelines for writing parameter descriptions depend on the kind of type or member that you are documenting, as well as on the type of the parameter itself. Write a description of each parameter, using the wording shown in the tables in the following sections. The sections and tables are organized by topic type.
 
-- [Parameters: Method and Constructor Topics](#method-and-constructor-topics)
-- [Parameters: On&lt;Event&gt; Method Topics](#on-event-method-topics)
-- [Parameters: Dispose(Boolean) Method Topics](#dispose-boolean-method-topics)
-- [Parameters: Event-Handler Delegate Topics](#event-handler-delegate-topics)
-- [Parameters: Operator Topics](#operator-topics)
+- [Parameters: Methods and constructors](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters%3A-Methods-and-constructors)
+- [Parameters: On&lt;Event&gt; methods](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters:-OnEvent---Methods)
+- [Parameters: Dispose(Boolean) method](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters:-Dispose(Boolean)-Methods)
+- [Parameters: Event-Handler Delegates](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters:-Event-handler-delegates)
+- [Parameters: Operators](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters:-Operators)
 
 For the phrasing to use for type parameters, see the Type Parameters Subsection.
