@@ -8,7 +8,7 @@ The Returns section describes the return value of a method or operator. docs.mic
 - If you need to document multiple return values that cannot be described in a single paragraph, use a table with the headings "Return value" and "Description". Introduce the table with the sentence "One of the following values:".
 - Do not bury important information about the return value in Remarks. Include it in the description, but point to Remarks for a lengthier discussion if necessary.
 
-The guidelines for writing return value descriptions depend on whether you are documenting a method or an operator, and on the type that is returned. Write a description of each return value, using the wording shown in the tables in the following sections.
+The guidelines for writing return value descriptions depend on whether you're documenting a method or an operator, and on the type that is returned. Write a description of each return value, using the wording shown in the tables in the following sections.
 
-- [Return Value: Method Topics](https://github.com/dotnet/dotnet-api-docs/wiki/Returns:-Methods)
-- [Return Value: Operator Topics](https://github.com/dotnet/dotnet-api-docs/wiki/Returns:-Operators)
+- [Returns: Methods](https://github.com/dotnet/dotnet-api-docs/wiki/Returns:-Methods)
+- [Returns: Operators](https://github.com/dotnet/dotnet-api-docs/wiki/Returns:-Operators)
