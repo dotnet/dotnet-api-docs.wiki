@@ -1,8 +1,4 @@
-The Returns section describes the return value of a method or operator.
-
-## Guidelines for Return Value
-
-docs.microsoft.com displays a Returns section automatically for methods that return values. Inside the \<returns> tag, add a paragraph that describes the return value.
+The Returns section describes the return value of a method or operator. docs.microsoft.com displays a Returns section automatically for methods that return values. Inside the \<returns> tag, add a paragraph that describes the return value.
 
 - Provide a clear description of the return value. Keep the description concise, but provide enough context to make it meaningful.
 - Use wording that is programming language-neutral.
