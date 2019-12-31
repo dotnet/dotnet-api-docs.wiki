@@ -1,4 +1,4 @@
-This Wiki contains our API Writing guidelines that we use when creating .NET API documentation!
+This Wiki contains the API writing guidelines that we use when creating .NET API documentation. Microsoft employees can also reference the reference section of the [Microsoft Writing Style Guide](https://styleguides.azurewebsites.net/Styleguide/Read?id=2700&topicid=28718).
 
 The following is a list of the sections covered in this Wiki:
 
@@ -26,4 +26,4 @@ The following is a list of the sections covered in this Wiki:
 * [[Exceptions]]
 * [[Remarks]]
 
-If you have suggestions or find any issues with the guidelines proposed here, please file [a new issue](https://github.com/dotnet/dotnet-api-docs/issues) for us to evaluate and address.
+If you have suggestions or find any issues with the guidelines proposed here, please file [a new issue](https://github.com/dotnet/dotnet-api-docs/issues) for the .NET team to evaluate and address.
