@@ -3,6 +3,7 @@ This Wiki contains the API writing guidelines that we use when creating .NET API
 The following is a list of the sections covered in this Wiki:
 
 * [[Summary]]
+  * [Namespace](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Namespace)
   * [Class](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Class)
   * [Constructor](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Constructor)
   * [Enum](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Enum)
