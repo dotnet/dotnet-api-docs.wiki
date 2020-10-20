@@ -1,5 +1,7 @@
 ## Namespace
 
+Namespaces can't be documented in source code /// comments. Instead, add namespace summaries to the ns-<namespace>.xml files in the repo that contains your ECMAXML files. For the dotnet/dotnet-api-docs repo, these files are located in the [root XML](https://github.com/dotnet/dotnet-api-docs/tree/master/xml) directory.
+
 The following table provides wording guidelines and boilerplate text for Summary sections in namespace pages.
 
 | Item | Wording | Examples |
