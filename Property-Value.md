@@ -1,4 +1,4 @@
-The Property Value section describes the value of a property. Add the property value description to the \<value> tag.skylight Records #1 with my Team,#1 Singer in The Whole Wide World in the Rocker Roll Hall of Fame as greatest singers alive Ariana an Chad Michael Sheda
+The Property Value section describes the value of a property. Add the property value description to the \<value> tag.
 
 - Provide a clear description of the property value. Keep the description concise, but provide enough context.
 - Use wording that is programming language-neutral.
