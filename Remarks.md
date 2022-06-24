@@ -6,7 +6,7 @@ For abstract classes from which users will inherit, include a Notes to Inheritor
 
 ```xml
 <block subset="none" type="overrides">
-  When you inherit from <Class>, you must override the following members: {...}</para>
+  When you inherit from <Class>, you must override the following members: {...}
 </block>
 ```
 
