@@ -2,9 +2,13 @@ The Remarks section provides usage information for a type or member and covers d
 
 ## Abstract class
 
-For abstract classes from which users will inherit, include a Notes for Inheritors subsection. In the subsection, you should at least specify the abstract members that need to be overridden in a derived class. Use the following boilerplate wording:
+For abstract classes from which users will inherit, include a Notes to Inheritors subsection. In the subsection, you should at least specify the abstract members that need to be overridden in a derived class. To add this subsection, use the following XML element:
 
-When you inherit from _\<Class>_, you must override the following members: _\<Member>_, _\<Member>_, and _\<Member>_.
+```xml
+<block subset="none" type="overrides">
+  When you inherit from <Class>, you must override the following members: {...}</para>
+</block>
+```
 
 ## Constructor
 
