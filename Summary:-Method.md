@@ -3,7 +3,7 @@ The following table provides wording guidelines and boilerplate text for Summary
 | Item | Wording | Examples |
 |------|---------|----------|
 | General method | \<Begin with a present-tense third-person verb.> | ***Application.DoEvents*** *method summary:*<br />Processes Windows messages that are currently in the message queue. |
-| Task-returning or async method | Asynchronously *\<present-tense third-person verb>* <XXX>. | ***HttpClient.GetStringAsync*** *method summary:*<br />Asynchronously sends a GET request to the specified Uri. |
+| Task-returning or async method | Asynchronously *\<present-tense third-person verb>* \<XXX>. | ***HttpClient.GetStringAsync*** *method summary:*<br />Asynchronously sends a GET request to the specified Uri. |
 | **Dispose** method, general overload | Releases the resources used by the current instance of the **\<class>** class. | ***ComponentDesigner.Dispose*** *method summary:*<br />Releases the resources used by the current instance of the **ComponentDesigner** class. |
 | **Dispose()** method | Releases the resources used by the current instance of the **\<class>** class. | ***Timer.Dispose*** *method summary:*<br />Releases the resources used by the current instance of the **Timer** class. |
 | **Dispose(Boolean)** method | Called by the **Dispose()** and **Finalize()** methods to release the managed and unmanaged resources used by the current instance of the **\<class>** class.  | ***DocumentDesigner.Dispose*** *method (Boolean):*<br />Called by the **Dispose()** and **Finalize()** methods to release the managed and unmanaged resources used by the current instance of the **DocumentDesigner** class. |
