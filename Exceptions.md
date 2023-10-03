@@ -44,7 +44,10 @@ Here are some variations on phrasing and formatting:
   |-----------|-----------|
   | **T:System.NotSupportedException** | In all cases. |
 
-For standard wording for the Summary section of methods that always throw exceptions, see [Summary: Method Topics](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Method#exception).
+  For standard wording for the Summary section of methods that always throw exceptions, see [Summary: Method Topics](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Method#exception).
 
-<!-- todo: add link later 
-For standard wording for the Summary and Remarks sections of methods that always throw exceptions, see [Summary: Method Topics](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Method) and Remarks: Topics for Members That Always Throw an Exception). -->
+- For task-returning methods, if the exception is stored in the task that's returned by the method, add boilerplate text at the end of the exception condition.
+
+  | Exception | Condition |
+  |-----------|-----------|
+  | **T:System.OperationCanceledException** | The cancellation token was canceled. This exception is stored into the returned task. |
