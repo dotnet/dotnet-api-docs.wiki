@@ -2,7 +2,7 @@ The following table shows the boilerplate wording for return value descriptions 
 
 | Return type | Wording | Examples |
 |-------------|---------|----------|
-| Task\<T> or ValueTask\<T> | A task object that, when awaited, produces &lt;*XXX*&gt;.<br /><br /> | Type: **Task\<String>**<br />A task object that, when awaited, produces the response body.<br /> |
+| Task\<T\> or ValueTask\<T\> | A task object that, when awaited, produces &lt;*XXX*&gt;.<br /><br /> | Type: **Task\<String\>**<br />A task object that, when awaited, produces the response body.<br /> |
 | Class, interface, or structure | &lt;*Noun phrase description without specifying the data type. Begin with an introductory article.*&gt;<br /><br /> **Note:**<br />If the abstraction is not clear from the context, you can use the wording "An object that identifies/specifies/contains *XXX*." However, avoid this unless there is no other way to describe the return value. | Type: **System.Threading.Thread**<br />The new thread.<br /><br />Type: **System.IAsyncResult**<br />The posted asynchronous request. |
 | Flag enum | A bitwise combination of the enumeration values &lt;*additional information, if necessary*&gt;. | Type: **System.IO.FileAccess**<br />A bitwise combination of the enumeration values. |
 | Other enum | One of the enumeration values &lt;*additional information, if necessary*&gt;. | Type: **System.Windows.Forms.DialogResult**<br />One of the enumeration values that indicates the return value of a dialog box. |
