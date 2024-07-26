@@ -2,7 +2,7 @@ This Wiki contains the API writing guidelines that we use when creating .NET API
 
 The following is a list of the sections covered in this Wiki:
 
-* [[Summary](https://github.com/dotnet/dotnet-api-docs/wiki/Summary)]
+* [Summary](https://github.com/dotnet/dotnet-api-docs/wiki/Summary)
   * [Class](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Class)
   * [Constructor](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Constructor)
   * [Enum](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Enum)
@@ -13,13 +13,13 @@ The following is a list of the sections covered in this Wiki:
   * [Operator](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Operator)
   * [Property](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Property)
   * [Overloaded member](https://github.com/dotnet/dotnet-api-docs/wiki/Summary%3A-Overloaded-member)
-* [[Parameters](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters)]
+* [Parameters](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters)
   * [Methods and constructors](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters%3A-Methods-and-constructors)
   * [On\<Event> Methods](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters:-OnEvent---Methods)
   * [Dispose(Boolean) Methods](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters:-Dispose(Boolean)-Methods)
   * [Event-handler delegates](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters:-Event-handler-delegates)
   * [Operators](https://github.com/dotnet/dotnet-api-docs/wiki/Parameters:-Operators)
-* [[Returns](https://github.com/dotnet/dotnet-api-docs/wiki/Returns)]
+* [Returns](https://github.com/dotnet/dotnet-api-docs/wiki/Returns)
   * [Methods](https://github.com/dotnet/dotnet-api-docs/wiki/Returns:-Methods)
   * [Operators](https://github.com/dotnet/dotnet-api-docs/wiki/Returns:-Operators)
 * [[Property Value]]
