@@ -1,4 +1,4 @@
-This Wiki contains the API writing guidelines that we use when creating .NET API documentation. Microsoft employees can also check the reference section of the Microsoft Writing Style Guide.
+This Wiki contains the API writing guidelines for creating .NET API documentation. Microsoft employees can also check the reference section of the Microsoft Writing Style Guide.
 
 The following is a list of the sections covered in this Wiki:
 
