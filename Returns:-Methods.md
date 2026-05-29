@@ -10,4 +10,4 @@ The following table shows the boilerplate wording for return value descriptions 
 | Other primitive or string | &lt;*Noun phrase description, without specifying the data type. Begin with an introductory article.*&gt; | Type: **System.String**<br />The string being read.<br />Type: **System.Int32**<br />The hash code for the current **SortDescription** object. |
 | Array | An array *XXX*. | Type: **System.Reflection.FieldInfo()**<br />An array that contains the fields implemented by a type. |
 
-**Note:** If the method throws an exception in all cases, use "N/A" as the return value description.
+**Note:** If the method throws an exception in all cases, use "This method doesn't return a value." as the return value description.
