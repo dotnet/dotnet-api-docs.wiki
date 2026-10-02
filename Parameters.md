@@ -2,7 +2,7 @@ The Parameters section lists and describes each parameter in the declaration.
 
 ## Guidelines
 
-docs.microsoft.com displays a Parameters section automatically if it's required.
+learn.microsoft.com displays a Parameters section automatically if it's required.
 
 - Include an accurate description of what should be passed for the parameter. When you write this description, think about how the parameter is used by the method.
 - Don't include a link to the parameter type, because that's added by the build, but you can specify the type in plain text (for example, "a string" for a **System.String** object). This reference should be programming language-neutral.
@@ -13,7 +13,7 @@ docs.microsoft.com displays a Parameters section automatically if it's required.
 
 ## How-To
 
-docs.microsoft.com automatically populates the Parameter column of the Parameters table with the name of each parameter, and applies the correct style. However, be sure to apply the **parameterReference** tag to other occurrences of parameter names throughout the documentation.
+learn.microsoft.com automatically populates the Parameter column of the Parameters table with the name of each parameter, and applies the correct style. However, be sure to apply the **parameterReference** tag to other occurrences of parameter names throughout the documentation.
 
 The guidelines for writing parameter descriptions depend on the kind of type or member that you are documenting, as well as on the type of the parameter itself. Write a description of each parameter, using the wording shown in the tables in the following sections. The sections and tables are organized by topic type.
 
